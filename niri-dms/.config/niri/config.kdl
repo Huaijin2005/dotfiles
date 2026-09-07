@@ -21,8 +21,8 @@ input {
     keyboard {
         xkb {}
 	
-	repeat-delay 200
-	repeat-rate 40
+	    repeat-delay 200 // 长按等待触发时间
+	    repeat-rate 28  // 长按后每秒键入数量
         numlock
     }
 
@@ -235,6 +235,12 @@ recent-windows {
         Alt+grave       { next-window filter="app-id"; }
         Alt+Shift+grave { previous-window filter="app-id"; }
     }
+}
+
+// 已有窗口时，新窗口不自动抢焦点。
+// 当前工作区为空时，首个窗口仍会成为活动窗口。
+window-rule {
+    open-focused false
 }
 
 // Include dms files

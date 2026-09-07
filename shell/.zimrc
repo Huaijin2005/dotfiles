@@ -7,42 +7,55 @@
 #
 
 # Sets sane Zsh built-in environment options.
+
+# 目录栈、历史、扩展 glob、禁止意外覆盖文件等基础选项。
 zmodule environment
+
 # Provides handy git aliases and functions.
-zmodule git
+# 提供 G 前缀的 Git aliases/functions。
+# zmodule git
+
 # Applies correct bindkeys for input events.
 zmodule input
+
 # Sets a custom terminal title.
+# 方向键、Home/End、Ctrl-左右、粘贴转义、命令行编辑等。
 zmodule termtitle
+
 # Utility aliases and functions. Adds colour to ls, grep and less.
+# 彩色 ls/grep/less 及通用工具函数。
 zmodule utility
 
-# <-- Normally new modules should be added here. Check each module documentation
-# for any caveats.
+# <-- Normally new modules should be added here. Check each module documentation for any caveats.
 
 #
 # Prompt & Theme
 #
 
+# 给 Zim 主题提供耗时、Git、路径信息。 这部分由 Starship 完成
+
 # Exposes how long the last command took to run to prompts.
-zmodule duration-info
+# zmodule duration-info
+
 # Exposes git repository status information to prompts.
-zmodule git-info
+# zmodule git-info
+
 # A heavily reduced, ASCII-only version of the Spaceship and Starship prompts.
 # zmodule asciiship
 # zmodule gitster
 
 # gitster needs enhanced prompt plugin
-zmodule prompt-pwd
+# zmodule prompt-pwd
 
 #
 # Completion
 #
 
+# 扩展并初始化补全系统。
 # Additional completion definitions for Zsh.
 zmodule zsh-users/zsh-completions --fpath src
-# Enables and configures smart and extensive tab completion, must be sourced
-# after all modules that add completion definitions.
+
+# Enables and configures smart and extensive tab completion, must be sourced after all modules that add completion definitions.
 zmodule completion
 
 #
@@ -51,13 +64,18 @@ zmodule completion
 
 # Fish-like syntax highlighting for Zsh, must be sourced after completion.
 # zmodule zsh-users/zsh-syntax-highlighting
+
 # Faster highlighting
+# 命令语法着色。
 zmodule zdharma-continuum/fast-syntax-highlighting
-# Fish-like history search for Zsh, must be sourced after
-# zsh-users/zsh-syntax-highlighting.
+
+# Fish-like history search for Zsh, must be sourced after zsh-users/zsh-syntax-highlighting.
+# 根据已输入前缀用上下键搜索历史。
 zmodule zsh-users/zsh-history-substring-search
-# Fish-like autosuggestions for Zsh. Add the following to your ~/.zshrc to boost
-# performance: ZSH_AUTOSUGGEST_MANUAL_REBIND=1
+
+# Fish-like autosuggestions for Zsh. Add the following to your ~/.zshrc to boost performance:
+# ZSH_AUTOSUGGEST_MANUAL_REBIND=1
+# 灰色历史建议。
 zmodule zsh-users/zsh-autosuggestions
 
 # enable search with fzf

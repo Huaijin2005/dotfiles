@@ -1,4 +1,20 @@
 export PROXY="http://127.0.0.1:7897"
+
+# Print the elapsed time from the beginning of .zshrc to the first prompt.
+# This hook removes itself after the first run, so later prompts have no added
+# work. All operations here are Zsh built-ins.
+function print_zsh_startup_time() {
+   autoload -Uz add-zsh-hook
+   add-zsh-hook -d precmd print_zsh_startup_time
+
+   if [[ -n ${_ZSH_STARTUP_T0:-} ]]; then
+      local -F 1 elapsed_ms
+      (( elapsed_ms = (EPOCHREALTIME - _ZSH_STARTUP_T0) * 1000 ))
+      printf 'Zsh startup: %.1f ms\n' ${elapsed_ms}
+      unset _ZSH_STARTUP_T0
+   fi
+}
+
 function proxy_on(){
 	export http_proxy="$PROXY"
 	export https_proxy="$PROXY"
@@ -97,4 +113,3 @@ function check_private() {
    fi
    return 1
 }
-

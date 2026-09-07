@@ -3,6 +3,11 @@
 # User configuration sourced by interactive shells
 #
 
+# # Record startup time as early as possible. zsh/datetime and EPOCHREALTIME are
+# # built-ins, so this does not spawn an external process.
+# zmodload -F zsh/datetime +p:EPOCHREALTIME
+# typeset -g _ZSH_STARTUP_T0=${EPOCHREALTIME}
+
 # -----------------
 # Zsh configuration
 # -----------------
@@ -150,5 +155,9 @@ fi
 
 # show hidden files for completion & match patterns
 setopt globdots
+
+# # Print the full startup time once, immediately before the first prompt.
+# autoload -Uz add-zsh-hook
+# add-zsh-hook precmd print_zsh_startup_time
 
 # }}} end of User Configuration

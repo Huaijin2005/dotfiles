@@ -42,3 +42,11 @@ eval "$(mise activate zsh)"
 
 # Bun global binaries
 export PATH="$HOME/.bun/bin:$PATH"
+
+# pnpm
+export PNPM_HOME="/home/huaijin/.local/share/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
