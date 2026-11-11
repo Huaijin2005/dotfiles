@@ -1,0 +1,13 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "amdGpuMonitor": {
+      "repo": "https://github.com/navidagz/dms-amd-gpu-monitor",
+      "commit": "430d783232fe00eb4ba046833021353e63c152ed"
+    },
+    "screenRecorder": {
+      "repo": "https://github.com/arqueon/dms-screen-recorder",
+      "commit": "40364a8530f4364e2fd6b0eb8802d5fe4f241b8f"
+    }
+  }
+}

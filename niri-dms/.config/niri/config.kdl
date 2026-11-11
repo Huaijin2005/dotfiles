@@ -237,11 +237,11 @@ recent-windows {
     }
 }
 
-// 已有窗口时，新窗口不自动抢焦点。
-// 当前工作区为空时，首个窗口仍会成为活动窗口。
-window-rule {
-    open-focused false
-}
+// // 已有窗口时，新窗口不自动抢焦点。
+// // 当前工作区为空时，首个窗口仍会成为活动窗口。
+// window-rule {
+//     open-focused false
+// }
 
 // Include dms files
 include "dms/colors.kdl"
