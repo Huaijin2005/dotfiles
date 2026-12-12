@@ -20,6 +20,16 @@
       "skillFolderHash": "748dbd5479246110977e3adb36534af3242f15a9",
       "installedAt": "2026-11-24T09:37:39.340Z",
       "updatedAt": "2026-11-24T09:37:39.340Z"
+    },
+    "get-job": {
+      "source": "agentenatalie/get-job",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/agentenatalie/get-job.git",
+      "commit": "c4a1572bf26c2863956528624ceff7568b2fe83e",
+      "skillPath": "SKILL.md",
+      "skillFolderHash": "ba7f723b657a63376ca7386ea6a949e568801aff9bb904936621de1775ea1fa0",
+      "installedAt": "2026-12-09T06:59:48.276Z",
+      "updatedAt": "2026-12-09T06:59:48.276Z"
     }
   },
   "dismissed": {
